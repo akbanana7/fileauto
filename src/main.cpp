@@ -1,8 +1,5 @@
 #include <QGuiApplication>
 #include <QQmlApplicationEngine>
-#include <QQmlContext>
-
-#include "backend/Counter.h"
 
 int main(int argc, char *argv[])
 {
@@ -10,13 +7,7 @@ int main(int argc, char *argv[])
 
     QQmlApplicationEngine engine;
 
-    Counter counter;
-
-    engine.rootContext()->setContextProperty(
-        "counter",
-        &counter
-    );
-
+    // Load the QML module, which registers Counter for use in its QML files.
     engine.loadFromModule("FlowForge", "Main");
 
     return app.exec();

@@ -8,18 +8,24 @@ qt_standard_project_setup()
 
 qt_add_executable(FlowForge
     src/main.cpp
-    src/backend/Counter.h
-    src/backend/Counter.cpp
 )
 
 qt_add_qml_module(FlowForge
     URI FlowForge
     VERSION 1.0
 
+    SOURCES
+        src/backend/counter.h
+        src/backend/counter.cpp
+
     QML_FILES
-        src/ui/Main.qml
+        src/qml/Main.qml
 )
 
 target_link_libraries(FlowForge
     PRIVATE Qt6::Quick
+)
+
+target_include_directories(FlowForge
+    PRIVATE src/backend
 )

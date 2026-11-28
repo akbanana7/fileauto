@@ -13,5 +13,6 @@ int Counter::value() const
 void Counter::increment()
 {
     ++m_value;
+    // This signal causes QML bindings that read value to update.
     emit valueChanged();
 }
