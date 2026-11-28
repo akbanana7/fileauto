@@ -15,8 +15,8 @@ qt_add_qml_module(FileAuto
     VERSION 1.0
 
     SOURCES
-        src/backend/counter.h
-        src/backend/counter.cpp
+        src/backend/mainMenuButtonHandler.cpp 
+        src/backend/mainMenuButtonHandler.h
 
     QML_FILES
         src/qml/Main.qml
