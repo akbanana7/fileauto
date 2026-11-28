@@ -7,4 +7,4 @@ cd -- "$(dirname -- "$SCRIPT_DIR")"
 cmake -S . -B build -G Ninja
 cmake --build build --parallel 2
 
-./build/FlowForge.exe
+./build/FileAuto.exe
