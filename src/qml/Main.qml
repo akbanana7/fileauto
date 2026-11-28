@@ -12,6 +12,10 @@ ApplicationWindow {
         id: newFileHandler
     }
 
+    OpenFileHandler {
+        id: openFileHandler
+    }
+
     visible: true
     width: 800
     height: 600
@@ -89,6 +93,8 @@ ApplicationWindow {
                     text: "Open File"
                     font.bold: true
                     font.pixelSize: 20
+
+                    onClicked: openFileHandler.initRead("temp.txt")
 
                     contentItem: Text {
                         text: openFileButton.text
