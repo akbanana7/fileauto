@@ -49,5 +49,8 @@ void OpenFileHandler::initRead(QString filename) {
         fileData.push_back(tempStr);
     }
 
-    emit fileDataChanged();
+    
+
+
+    emit fileDataChanged(); // Signal to QML -- make sure it's at end of function
 }
