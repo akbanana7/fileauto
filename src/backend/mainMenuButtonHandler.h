@@ -19,7 +19,7 @@ class NewFileHandler : public QObject {
 
         // std::string readStr() const; // Links to line 12 as the read function
 
-        Q_INVOKABLE void makeNewFile(std::string mode);
+        Q_INVOKABLE void makeNewFile();
 
     signals:
         void stringChanged(); // Signal from cpp script. Links to line 12

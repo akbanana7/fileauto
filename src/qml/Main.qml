@@ -27,7 +27,7 @@ ApplicationWindow {
         Rectangle {
             anchors.fill: parent
 
-            color: "#1A535C"
+            color: '#9683ff'
 
             Column {
                 anchors.centerIn: parent // Center reference is parent
@@ -48,7 +48,7 @@ ApplicationWindow {
     Rectangle {
         anchors.fill: parent
         anchors.centerIn: parent
-        color: "#4ECDC4"
+        color: '#443c70' // Serves as main body background
         
         ColumnLayout {
             width: parent.width
@@ -64,7 +64,7 @@ ApplicationWindow {
                 Button {
                     id: newFileButton
 
-                    onClicked: newFileHandler.test1()
+                    onClicked: newFileHandler.makeNewFile()
 
                     text: "New File"
                     font.bold: true
@@ -81,7 +81,7 @@ ApplicationWindow {
                     }
 
                     background: Rectangle {
-                        color: newFileButton.down ? "#555555" : "#F7FFF7"
+                        color: newFileButton.down ? "#6458a9" : "#9683ff"
                         radius: 7
                     }
                 }
@@ -107,7 +107,7 @@ ApplicationWindow {
                     }
 
                     background: Rectangle {
-                        color: openFileButton.down ? "#555555" : "#F7FFF7"
+                        color: openFileButton.down ? '#6458a9' : "#9683ff"
                         radius: 7
                     }
                 }
@@ -118,7 +118,7 @@ ApplicationWindow {
 
     footer: Rectangle {
         implicitHeight: 50
-        color: '#007dd0'
+        color: '#9683ff'
 
         Text {
             anchors.centerIn: parent

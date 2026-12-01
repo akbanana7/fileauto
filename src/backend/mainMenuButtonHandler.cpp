@@ -13,7 +13,7 @@ NewFileHandler::NewFileHandler(QObject *parent) // Construct class (inherited fr
 {
 }
 
-void NewFileHandler::makeNewFile(std::string mode) {
+void NewFileHandler::makeNewFile() {
     std::cout << "Functionality not added\n";
     emit stringChanged(); // Temp, leave in until functionality complete
 }
