@@ -113,34 +113,6 @@ ApplicationWindow {
                 }
                 
             }
-            RowLayout { // 2nd Row
-                Layout.alignment: Qt.AlignCenter
-                Layout.preferredWidth: parent.width * 0.6
-                Layout.preferredHeight: 50
-                spacing: 5
-
-                Button {
-                    id: tempAutoButton
-                    text: "Temporary Automation"
-                    font.bold: true
-                    font.pixelSize: 20
-
-                    contentItem: Text {
-                        text: tempAutoButton.text
-                        font: tempAutoButton.font
-
-                        color: tempAutoButton.down ? "white" : "black"
-
-                        horizontalAlignment: Text.AlignHCenter
-                        verticalAlignment: Text.AlignVCenter                    
-                    }
-
-                    background: Rectangle {
-                        color: tempAutoButton.down ? "#555555" : "#F7FFF7"
-                        radius: 7
-                    }
-                }
-            }
         }
     }
 

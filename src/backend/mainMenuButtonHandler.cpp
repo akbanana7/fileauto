@@ -13,9 +13,9 @@ NewFileHandler::NewFileHandler(QObject *parent) // Construct class (inherited fr
 {
 }
 
-void NewFileHandler::test1() {
-    std::cout << "yo\n";
-    emit stringChanged();
+void NewFileHandler::makeNewFile(std::string mode) {
+    std::cout << "Functionality not added\n";
+    emit stringChanged(); // Temp, leave in until functionality complete
 }
 
 
