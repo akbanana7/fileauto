@@ -50,25 +50,27 @@ ApplicationWindow {
         anchors.centerIn: parent
         color: '#443c70' // Serves as main body background
         
-        ColumnLayout {
+        RowLayout { // Main body
             width: parent.width
-            height: implicitHeight
+            height: parent.height
             anchors.centerIn: parent
 
-            RowLayout {
-                Layout.alignment: Qt.AlignCenter
-                Layout.preferredWidth: parent.width * 0.6
-                Layout.preferredHeight: 50
-                spacing: 2
+            ColumnLayout { // Left menu
+                Layout.preferredWidth: parent.width * 0.15
+                Layout.preferredHeight: parent.height
+                Layout.margins: 5
+
+                spacing: 5
 
                 Button {
                     id: newFileButton
 
                     onClicked: newFileHandler.makeNewFile()
+                    
 
                     text: "New File"
                     font.bold: true
-                    font.pixelSize: 20
+                    font.pixelSize: 15
 
                     contentItem: Text {
                         text: newFileButton.text
@@ -88,13 +90,11 @@ ApplicationWindow {
                 Button {
                     id: openFileButton
 
-                    
+                    onClicked: openFileHandler.initRead("temp.txt")
 
                     text: "Open File"
                     font.bold: true
-                    font.pixelSize: 20
-
-                    onClicked: openFileHandler.initRead("temp.txt")
+                    font.pixelSize: 15
 
                     contentItem: Text {
                         text: openFileButton.text
@@ -112,6 +112,14 @@ ApplicationWindow {
                     }
                 }
                 
+            }
+
+            Rectangle { // Main background for editor
+                Layout.preferredHeight: parent.height
+                Layout.preferredWidth: parent.width * 0.85
+                Layout.alignment: Qt.AlignRight
+
+                color: "#FFFFFF"
             }
         }
     }
